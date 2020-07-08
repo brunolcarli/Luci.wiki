@@ -22,7 +22,7 @@
 
 - **Projeto e Sistema**:
     + [Objetivos]()
-    + [Arquitetura do sistema]()
+    + [Arquitetura do sistema](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema)
     + [Modelos de dados]()
     + [Tecnologias]()
     + [Arquitetura de comandos]()
