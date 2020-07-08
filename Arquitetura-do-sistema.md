@@ -7,5 +7,9 @@ Esta página pretende descrever e ilustrar o comportamento e interação do sist
 - [Arquitetura emocional]()
     + [Ampulheta das emoções]()
     + [Variação de humor]()
+- [Mecanismos de memória]():
+    + [Memória de curto prazo]()
+    + [Memória de longo prazo]()
+    + [Blocos de conversa]()
 - [Mecanismos de seleção de respostas]()
 - [Treinamento dos modelos de machine learning]()
