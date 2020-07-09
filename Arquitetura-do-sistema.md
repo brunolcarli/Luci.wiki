@@ -11,7 +11,7 @@ Esta página pretende descrever e ilustrar o comportamento e interação do sist
     + Memória de curto prazo
     + Memória de longo prazo
     + Blocos de conversa
-- Mecanismos de seleção de respostas
+- [Mecanismos de seleção de respostas](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#arquitetura-de-inten%C3%A7%C3%B5es)
 - Modelos de machine learning
 
 <hr />
@@ -88,3 +88,45 @@ Luci deve entender que esta é uma **boa intenção** (Good intention) e diz res
 
 > "Bom diaaa 😃 :"
 
+## Mecanismos de seleção de respostas
+
+
+### Respondendo intenções
+
+A forma mais básica de seleção de resposta para a arquitetura de intenções é definida pela escolha aleatória de uma dentre **N** possibilidades de exemplos ja pré-definidos de respostas para uma determinada intenção. O exemplo ilustrado no diagrama de atividades a seguir propõe o mecanismo de escolha "inocente", pois escolhe inocentemente uma resposta conhecida para uma intenção identificada:
+
+![random naive intention response](https://cdn.discordapp.com/attachments/730553974591062018/730864229275664518/Random_predefined_intention_response_abstract_example.png)
+
+Desta forma, uma intenção `A` somente retornaria as respostas `this is cool`, `allright the` ou `sure i like`. Os vetores de saida devem ser mapeados no módulo `output_vectors.py`
+
+#### Algoritmo encadeado simples
+
+Se unirmos as peças construiremos o algoritmo de seleção de respostas de intenções simples, inocente, porém funcional até certo ponto.
+
+![simple intention response mechanism](https://cdn.discordapp.com/attachments/730553974591062018/730875290397442113/Basic_naive_abstract_response_mechanism.png)
+
+A ideia trata, em um âmbito geral, de receber uma mensagem de texto, classificar sua intenção, retornar uma resposta adequada para a intenção classificada. No diagrama abaixo, as linhas vermelhas indicam o caminho que a mensagem de exemplo faria pelo algoritmo:
+
+![Example 1](https://cdn.discordapp.com/attachments/730553974591062018/730880188073639946/Example_simple_mechanism.png)
+
+Ao analisar o algoritmo podemos modularizá-lo em camadas de processamento, sendo elas:
+
+- **Camada de entrada**:
+    + Esta camada pode ser definida como um input ou parâmetro de entrada, cujo possua como tipo de dado uma cadeia de caracteres, ou seja, um texto.
+- **Camada classificação de intenção**:
+    + Esta camada aplica modelos treinados sobre a forma vetorial do texto para classifica-los de acordo com as intenções definidas nos modelos de treinamento e reconhecimento de intenções projetado no sistema. Uma vez processada a forma vetorial da entrada esta é devolvida como número representando a resposta do algoritmo, o número é mapeado para um enumerador que designa a intenção.
+- **Camada de seleção de resposta da intenção**:
+    + Baseado na intenção devolvida pelo classificador, que nesta etapa deve ser um dado do tipo enumerador, representando uma das intenções definidas no código-fonte é mapeada para um vetor de possíveis respostas coerentes para esta intenção. Escolhe-se uma à critério aleatório e retorna como saída.
+- **Camada de saída**:
+    + Devolve para o módulo solicitante como saída o retorno obtido da camada de seleção da resposta.
+
+Este mecanismo é um primeiro passo para uma possível otimização, cuja envolve algumas camadas a mais, sendo elas:
+
+- Camada de análise léxica:
+    + Deve analisar o texto buscando extrair mais informações que possam refinar ainda mais a seleção da resposta. Tais elementos podem ser hora e local, sujeito, objeto, pronomes, verbo, dentre entre outros elementos textuais de magnitude sintática que sejam relevantes.
+- Camada de tomada de decisão:
+    + Propõe se não, o maior desafio cujo é projetar um mecanismo tomador de decisão, cujo identifique qual melhor saída a ser retornada baseada em diferentes fatores, como intenções, humor do bot ou mesmo outras possibilidades ainda não pensadas.
+
+Esta é uma proposta de otimização futura que ainda carece de melhor definição:
+
+![future optimization](https://cdn.discordapp.com/attachments/730553974591062018/730919804957098106/Complex_intention_response_archicture.png)
