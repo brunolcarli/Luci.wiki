@@ -21,16 +21,16 @@
 # Índice
 
 - **Projeto e Sistema**:
-    + [Objetivos]()
+    + Objetivos
     + [Arquitetura do sistema](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema)
-    + [Modelos de dados]()
-    + [Tecnologias]()
-    + [Arquitetura de comandos]()
+    + Modelos de dados
+    + Tecnologias
+    + Arquitetura de comandos
 - **Tutoriais**:
-    + [Conversando com o bot]()
-    + [Comandos do bot]()
-    + [Humor da Luci]()
-    + [Treinando os algoritmos]()
+    + Conversando com o bot
+    + Comandos do bot
+    + Humor da Luci
+    + Treinando os algoritmos
 
 - [A menina da foto](https://github.com/brunolcarli/Luci/wiki/The-girl-of-the-picture)
 
