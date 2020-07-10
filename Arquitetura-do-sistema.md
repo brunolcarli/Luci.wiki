@@ -11,7 +11,7 @@ Esta página pretende descrever e ilustrar o comportamento e interação do sist
     + Memória de curto prazo
     + Memória de longo prazo
     + Blocos de conversa
-- [Mecanismos de seleção de respostas](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-de-inten%C3%A7%C3%B5es)
+- [Mecanismos de seleção de respostas](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema#mecanismos-de-sele%C3%A7%C3%A3o-de-respostas)
 - Modelos de machine learning
 
 <hr />
