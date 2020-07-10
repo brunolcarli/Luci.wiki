@@ -21,7 +21,7 @@
 # Índice
 
 - **Projeto e Sistema**:
-    + Objetivos
+    + [Objetivos](https://github.com/brunolcarli/Luci/wiki/Objetivos-e-metas)
     + [Arquitetura do sistema](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema)
     + Modelos de dados
     + Tecnologias
