@@ -74,7 +74,7 @@ Supondo que o diagrama ilustrativo de atividades abaixo proponha que o sistema p
 ![abstract intention tree](https://cdn.discordapp.com/attachments/730553974591062018/730802246203342978/Abstract_Intention_Tree_example.png)
 
 
-Para uma primeira intensão de release (`v1`) definiu-se as seguintes intenções que Luci poderá identificar, estas estão ilustradas no seguinte mapa mental:
+Para uma primeira intenção de release (`v1`) definiu-se as seguintes intenções que Luci poderá identificar, estas estão ilustradas no seguinte mapa mental:
 
 ![global intentions mindmap](https://cdn.discordapp.com/attachments/730553974591062018/730806690789720114/Luci_Intentions_mindmap.png)
 
