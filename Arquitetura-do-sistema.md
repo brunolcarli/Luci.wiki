@@ -97,7 +97,7 @@ A forma mais básica de seleção de resposta para a arquitetura de intenções 
 
 ![random naive intention response](https://cdn.discordapp.com/attachments/730553974591062018/730864229275664518/Random_predefined_intention_response_abstract_example.png)
 
-Desta forma, uma intenção `A` somente retornaria as respostas `this is cool`, `allright the` ou `sure i like`. Os vetores de saida devem ser mapeados no módulo `output_vectors.py`
+Desta forma, uma intenção `A` somente retornaria as respostas `this is cool`, `allright then` ou `sure i like`. Os vetores de saida devem ser mapeados no módulo `output_vectors.py`
 
 #### Algoritmo encadeado simples
 
