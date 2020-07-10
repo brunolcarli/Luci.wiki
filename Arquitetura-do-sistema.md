@@ -1,4 +1,4 @@
-Esta página pretende descrever e ilustrar o comportamento e interação do sistema, tanto em uma visão interna relacionada a estrutura de seus componentes e algoritmos, como sua comunicação com atores externos como usuários e APIs.
+Esta página pretende descrever e ilustrar o comportamento e interação do sistema, tanto em uma visão interna relacionada a estrutura de seus componentes e algoritmos, como sua comunicação com atores externos como usuários e APIs. Ao longo deste documento irei me referir ao sistema em si como `a Luci` ou apenas `Luci`.
 
 - [Visão global](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#vis%C3%A3o-global)
 - Comunicação com usuário
@@ -18,8 +18,7 @@ Esta página pretende descrever e ilustrar o comportamento e interação do sist
 
 ## Visão global
 
-A partir de uma visão global do sistema, pode-se dizer que a Luci (irei me referir ao sistema em si como `a Luci` ou apenas `Luci`)
- depende em partes de outros atores externos para sua completude em termos de sistema. Um usuário, em princípio é o ator principal cujo não justificaria os fins deste projeto sem sua existência. Este (o Usuário) pode ser representado por inúmeras interfaces clientes que enviem uma mensagem de texto para um servidor Discord de qual Luci faça parte. As mensagens enviadas serão processadas por Luci, que poderá interpretar a mensagem de texto como:
+A partir de uma visão global do sistema, pode-se dizer que a Luci depende em partes de outros atores externos para sua completude em termos de sistema. Um usuário, em princípio é o ator principal cujo não justificaria os fins deste projeto sem sua existência. Este (o Usuário) pode ser representado por inúmeras interfaces clientes que enviem uma mensagem de texto para um servidor Discord de qual Luci faça parte. As mensagens enviadas serão processadas por Luci, que poderá interpretar a mensagem de texto como:
 
 - **Uma mensagem endereçada ao canal**;
 - **Uma mensagem endereçada a Luci em um canal**;
