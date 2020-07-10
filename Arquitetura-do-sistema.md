@@ -1,17 +1,17 @@
 Esta página pretende descrever e ilustrar o comportamento e interação do sistema, tanto em uma visão interna relacionada a estrutura de seus componentes e algoritmos, como sua comunicação com atores externos como usuários e APIs.
 
-- [Visão global](https://github.com/brunolcarli/jion)
+- [Visão global](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#vis%C3%A3o-global)
 - Comunicação com usuário
 - Comunicação com APIs
-- [Arquitetura de intenções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#arquitetura-de-inten%C3%A7%C3%B5es)
-- [Arquitetura emocional](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#arquitetura-emocional)
-    + [Ampulheta das emoções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#ampulheta-das-emo%C3%A7%C3%B5es)
-    + [Variação de humor](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#varia%C3%A7%C3%A3o-de-humor)
+- [Arquitetura de intenções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-de-inten%C3%A7%C3%B5es)
+- [Arquitetura emocional](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-emocional)
+    + [Ampulheta das emoções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#ampulheta-das-emo%C3%A7%C3%B5es)
+    + [Variação de humor](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#varia%C3%A7%C3%A3o-de-humor)
 - Mecanismos de memória:
     + Memória de curto prazo
     + Memória de longo prazo
     + Blocos de conversa
-- [Mecanismos de seleção de respostas](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#arquitetura-de-inten%C3%A7%C3%B5es)
+- [Mecanismos de seleção de respostas](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-de-inten%C3%A7%C3%B5es)
 - Modelos de machine learning
 
 <hr />
