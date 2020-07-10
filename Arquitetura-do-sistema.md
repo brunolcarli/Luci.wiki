@@ -4,9 +4,9 @@ Esta página pretende descrever e ilustrar o comportamento e interação do sist
 - Comunicação com usuário
 - Comunicação com APIs
 - [Arquitetura de intenções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#arquitetura-de-inten%C3%A7%C3%B5es)
-- Arquitetura emocional
-    + Ampulheta das emoções
-    + Variação de humor
+- [Arquitetura emocional](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#arquitetura-emocional)
+    + [Ampulheta das emoções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#ampulheta-das-emo%C3%A7%C3%B5es)
+    + [Variação de humor](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/_edit#varia%C3%A7%C3%A3o-de-humor)
 - Mecanismos de memória:
     + Memória de curto prazo
     + Memória de longo prazo
@@ -130,3 +130,67 @@ Este mecanismo é um primeiro passo para uma possível otimização, cuja envolv
 Esta é uma proposta de otimização futura que ainda carece de melhor definição:
 
 ![future optimization](https://cdn.discordapp.com/attachments/730553974591062018/730919804957098106/Complex_intention_response_archicture.png)
+
+## Arquitetura emocional
+
+Uma das features propostas para este projeto é que Luci possa ter suas próprias emoções e mude seu humor dependendo do ambiente em que estiver inserida. O comportamento dos outros usuários do servidor influenciarão no humor de Luci, que por sua vez poderá influenciar os retornos de Luci como resposta para o chat.
+
+### Ampulheta das emoções
+
+Para medir e definir o humor de Luci foi-se inspirado na teoria da Ampulheta de emoções ([*The hourglass of emotions*](https://sentic.net/hourglass-of-emotions.pdf)) de E. Cambria, A. Livingstone, e A. Hussain (2012) apresentando o seguinte esquema:
+
+![hourglass](https://cdn.discordapp.com/attachments/730553974591062018/730932636893315072/The-Hourglass-of-Emotions.png)
+
+As emoções apresentadas nas faixas máximas (+3, -3) não serão consideradas para este projeto, representado demasiada complexidade e eticamente respeitando as proposições das leis da robótica. Portanto será utilizado como mapa de emoções os dados apresentados na tabela adaptada abaixo:
+
+|    | Pleasantness | Attention    | Sensitivity  | Aptitude   |
+|----|--------------|--------------|--------------|------------|
+| 2  | joy          | anticipation | anger        | trust      |
+| 1  | serenity     | interest     | annoyance    | acceptance |
+| 0  | ok           | ok           | ok           | ok         |
+| -1 | pensiveness  | distraction  | apprehension | boredom    |
+| -2 | grief        | amazement    | terror       | loathing   |
+
+
+Luci deve guardar uma tabela de emoções que é alterada conforma comunidade interage nos canais de chat.
+
+
+### Variação de humor
+
+O humor de Luci varia conforme suas emoções vão se modificando, isto é com base nos dados que ela recebe no chat. A modificação do humor se da conforma os seguintes acontecimentos:
+
+- **Texto positivo** ➕ 
+    + Quando Luci recebe um texto positivo os seguintes atributos são incrementados de acordo com a polaridade do texto:
+        - ➕ `Pleasantness`;
+        - ➕ `Attention`;
+
+- **Texto de amigos** ➕ 
+    + Quando Luci recebe um texto positivo ou neutro de usuários que ela considera amigo:
+        - ➕ `Pleasantness`;
+        - ➕ `Aptitude`;
+
+- **Boa intenção** ➕ 
+    + Quando Luci identifica uma boa intenção:
+        - ➕ `Attention`;
+        - ➕ `Aptitude`;
+
+- **Textos negativos** ➖ 
+    + Quando Luci recebe textos negativos:
+        - ➖ `Pleasantness`;
+        - ➖ `Attention`;
+
+- **Texto negativo de amigos** ➖
+    + Quando Luci recebe um texto negativo ou ofensivo de usuários que ela considera amigo:
+        - ➖  `Pleasantness`;
+        - ➖  `Aptitude`;
+
+- **Texto ofensivo** ➖
+    + Quando Luci recebe um texto que ela considerar ofensivo:
+        - ➖  `Pleasantness`;
+        - ➖  `Sensitivity`;
+
+- **Má intenção** ➖ 
+    + Quando Luci recebe um texto que ela identifique como má intenção:
+        - ➖  `Sensitivity`;
+        - ➖  `Attention`;
+        - ➖  `Aptitude`;
