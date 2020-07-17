@@ -29,7 +29,7 @@ Os datasets são arquivos no formato `.json` e devem conter o seguinte formato:
 
 Os dados são uma lista de **textos** que possuem relação com uma **intenção**. No exemplo acima o texto `E assim vai...` possui relação com a intenção de número `2`. Os modelos serão treinados para realizar esta classificação. 
 
-**Atenção**: Os valores de intenção devem ser coerentes com as intenções projetadas, que estão tabeladas [aqui](), do contrário o bot poderá apresentar mal funcionamento em decorrência da classificação incorreta da intenção recebida.
+**Atenção**: Os valores de intenção devem ser coerentes com as intenções projetadas, que **estão tabeladas [aqui](https://github.com/brunolcarli/Luci/wiki/Mapa-de-inten%C3%A7%C3%B5es), do contrário o bot poderá apresentar mal funcionamento em decorrência da classificação incorreta da intenção recebida.**
 
 Os datasets devem estar em `luci/core/training/json/intentions/`no diretório correspondente a sua intenção:
 
@@ -279,3 +279,29 @@ Ran 42 tests in 12.965s
 
 Esta mensagem é a que queremos ver ao executar os testes automáticos. Isso indica que o modelo está ótimo e atende ao que foi proposto.
 
+## Versionando
+
+Antes de subir sua contribuição e solicitar o Pull Request (sempre apontando para branch *develop*) faça antes um
+
+```
+git pull
+```
+
+para garantir que seu repositório está sincronizado  com o repositório mãe no github.
+
+Versione o bot com o comando:
+
+
+```
+$ bumpversion patch
+```
+
+Isso irá modificar os arquivos:
+
+- `luci/settings.py`;
+- `README.md`;
+- `.bumversion.cfg`;
+
+Faça o *commit* dos três arquivos com a mensagem `CHANGE version`;
+
+Então poderás realizar o *push* e pedir o Pull Request para a branch develop. Aguardo suma contrib :)
