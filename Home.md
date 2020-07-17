@@ -32,6 +32,7 @@
     + Humor da Luci
     + Treinando os algoritmos
 
+- [Como contribuir](https://github.com/brunolcarli/Luci/wiki/Contributing)
 - [A menina da foto](https://github.com/brunolcarli/Luci/wiki/The-girl-of-the-picture)
 
 
