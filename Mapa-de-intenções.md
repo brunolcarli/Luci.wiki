@@ -75,4 +75,3 @@ As intenções são mapeadas através de rótulos numéricos. As tabelas abaixo 
 | 4      | ILLEGAL_STUFF     |
 | 5      | THREAT            |
 | 6      | FORBBIDEN         |
-| 7      | GOODBYE           |
