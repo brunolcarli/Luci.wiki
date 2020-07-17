@@ -24,6 +24,7 @@
     + [Objetivos](https://github.com/brunolcarli/Luci/wiki/Objetivos-e-metas)
     + [Arquitetura do sistema](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema)
     + Modelos de dados
+    + [Mapa de intenções](https://github.com/brunolcarli/Luci/wiki/Mapa-de-inten%C3%A7%C3%B5es)
     + Tecnologias
     + Arquitetura de comandos
 - **Tutoriais**:
