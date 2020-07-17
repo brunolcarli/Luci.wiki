@@ -62,6 +62,28 @@ Atualmente Luci comunica-se de maneira mais dependente da API [LISA](https://git
 
 Atualmente o estagio de desenvolvimento encontra-se no extremo início, podendo ainda ocultar possibilidades inexploradas que serão, no decorrer do desenvolvimento, apresentando suas resoluções.
 
+## Comunicação com usuário
+
+Entende-se por **usuário** aqui qualquer utilizador dos serviços Discord, devidamente cadastrado no Discord e reconhecido pela API como `guild.member`, pertencente à pelo menos um servidor em comum com a Luci.
+
+A interação com o usuário é realizada, a priori, através da API do Discord, esta é o link entre as entradas de um usuário nos chats dos canais em servidores Discord e o sistema da Luci. Se ambos usuário e Luci compartilharem um mesmo servidor, Luci poderá processar as mensagens enviadas pelo usuário em um canal que ela possua autorização para ler as mensagens. Este procedimento é padrão no desenvolvimento de bots para esta plataforma, pois ambos dependem da comunicação via API da plataforma.
+
+A prioridade de processamento é sempre dos comandos internos, que devem ser iniciados pelo prefixo `!`. Caso um comando seja enviado Luci verificará se é um comando reconhecido por ela, do contrário irá processar a mensagem de texto.
+
+Se a mensagem possuir conteúdo ofensivo, Luci imediatamente responderá com uma frase adequada, como por exemplo, solicitar ao membro que por gentileza demonstra mais respeito.
+
+Do contrário Luci somente responderá o chat se tiver sido devidamente *marcada* pelo usuário (**@Luci**), que deverá processar o texto buscando extrair a intenção da mensagem e retornando a resposta mais adequada.
+
+O diagrama de caso de uso abaixo ilustra esta interação:
+
+
+Uma vez recebida uma mensagem de um usuário através da API Luci irá processar a mensagem, que pode desencadear um comportamento, como uma resposta à mensagem ou comando.
+
+
+
+![user interaction](https://cdn.discordapp.com/attachments/730553974591062018/731230548491501618/User_interaction_Usecase.png)
+
+
 ## Arquitetura de intenções
 
 Uma das features que orientam o paradigma de processamento e resposta de uma mensagem de texto deste projeto é baseada na identificação da intenção da mensagem. Para tanto, foi definido no escopo do sistema duas camadas de intenção que Luci pode vir a identificar.
