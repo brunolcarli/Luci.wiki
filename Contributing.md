@@ -284,7 +284,7 @@ Esta mensagem é a que queremos ver ao executar os testes automáticos. Isso ind
 Antes de subir sua contribuição e solicitar o Pull Request (sempre apontando para branch *develop*) faça antes um
 
 ```
-git pull
+$ git pull
 ```
 
 para garantir que seu repositório está sincronizado  com o repositório mãe no github.
