@@ -1,7 +1,7 @@
 Esta página pretende descrever e ilustrar o comportamento e interação do sistema, tanto em uma visão interna relacionada a estrutura de seus componentes e algoritmos, como sua comunicação com atores externos como usuários e APIs. Ao longo deste documento irei me referir ao sistema em si como `a Luci` ou apenas `Luci`.
 
 - [Visão global](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#vis%C3%A3o-global)
-- Comunicação com usuário
+- [Comunicação com usuário](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema#comunica%C3%A7%C3%A3o-com-usu%C3%A1rio)
 - Comunicação com APIs
 - [Arquitetura de intenções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-de-inten%C3%A7%C3%B5es)
 - [Arquitetura emocional](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-emocional)
