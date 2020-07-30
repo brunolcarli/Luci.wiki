@@ -4,7 +4,13 @@ O sistema, assim denominado `Luci` deve reconhecer a si mesma como ator assim co
 
 O sistema deve poder também adotar comportamentos diferentes em relação ao próprio humor, que deve variar de acordo com as relações que estabelece com os atores que interagem com o sistema. Luci pretende ser um **sistema aberto** que como descreve [Morin (2011)](https://github.com/brunolcarli/Luci/wiki/Objetivos-e-metas#morin-e-introdu%C3%A7%C3%A3o-ao-pensamento-complexo-tradu%C3%A7%C3%A3o-eliane-lisboa-4-ed---porto-alegre-sulina-2011) "dependem de uma alimentação externa" sendo então alimentada pela interação com os usuários do servidor.
 
-## Quem?
+
+## Caráter
+
+O caráter deve definir o padrão de comportamento característico da Luci, assim é claro como há de ser entre os seres da espécie humana. De acordo com Abbagnano (2007, p.133) "Em particular, o modo de ser ou de comportar-se habitual e constante1 de uma pessoa, à medida que individualiza e distingue a própria pessoa."
+
+Assim pretende-se não somente definir um ponto de partida inicial ao qual Luci deve iniciar sua jornada no mundo humano, o caráter típico comportamental de uma criança de oito anos, mas também de desenvolver novos comportamentos frente os ambientes (servidores) aos quais estiver inserida.
+
 
 - Luci é um bot porém;
 - Luci reconhece-se como um criança que possui oito anos de idade;
@@ -31,4 +37,6 @@ O sistema deve poder também adotar comportamentos diferentes em relação ao pr
 
 # Referências
 
+
+##### Abbagnano, N. Dicionário de filosofia. Revisão e tradução Ivone Castilho Benedetti. 5˚ ed. São Paulo, Martins Fontes, 2007.
 ##### Morin, E. Introdução ao pensamento complexo. Tradução Eliane Lisboa. 4˚ ed. - Porto Alegre, Sulina, 2011.
