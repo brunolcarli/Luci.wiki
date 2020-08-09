@@ -56,9 +56,9 @@ Luci compreende que uma mensagem pode ser um comando interno quando iniciado pel
 
 O diagrama de caso de uso abaixo ilustra, de maneira global as interações que Luci possui e poderá vir a integrar:
 
-![global_uc](https://i.ibb.co/syKQvSH/Global-usecase.png)
+![global_uc](https://i.ibb.co/wQ9pVSr/WEB-API-interactions.png)
 
-Atualmente Luci comunica-se de maneira mais dependente da API [LISA](https://github.com/brunolcarli/Lisa) para realizar tarefas de processamento de linguagem natural. A API BotsBackend disponibiliza um banco de dados para armazenamento e recuperação de quotes, podendo ser futuramente substituída completamente pela memória de longo prazo, representada por uma [API](https://github.com/brunolcarli/jion) onde ficarão armazenados os esquemas de bancos de memória e aprendizagem da Luci.
+Atualmente Luci comunica-se de maneira mais dependente da API [LISA](https://github.com/brunolcarli/Lisa) para realizar tarefas de processamento de linguagem natural. A API [Jion](https://github.com/brunolcarli/jion) disponibiliza um banco de dados para armazenamento e recuperação de quotes, emoções e tudo o mais que Luci aprender, representando sua memória de longo prazo.
 
 Atualmente o estagio de desenvolvimento encontra-se no extremo início, podendo ainda ocultar possibilidades inexploradas que serão, no decorrer do desenvolvimento, apresentando suas resoluções.
 
