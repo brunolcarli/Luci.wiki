@@ -304,4 +304,4 @@ Isso irá modificar os arquivos:
 
 Faça o *commit* dos três arquivos com a mensagem `CHANGE version`;
 
-Então poderás realizar o *push* e pedir o Pull Request para a branch develop. Aguardo suma contrib :)
+Então poderás realizar o *push* e pedir o Pull Request para a branch develop. Aguardo sua contrib :)
