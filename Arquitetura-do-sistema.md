@@ -70,7 +70,7 @@ A interação com o usuário é realizada, a priori, através da API do Discord,
 
 A prioridade de processamento é sempre dos comandos internos, que devem ser iniciados pelo prefixo `!`. Caso um comando seja enviado Luci verificará se é um comando reconhecido por ela, do contrário irá processar a mensagem de texto.
 
-Se a mensagem possuir conteúdo ofensivo, Luci imediatamente responderá com uma frase adequada, como por exemplo, solicitar ao membro que por gentileza demonstra mais respeito.
+Se a mensagem possuir conteúdo ofensivo, Luci determinará uma probabilidade de 50% de chances de responder com uma frase adequada, como por exemplo, solicitar ao membro que por gentileza demonstre mais respeito.
 
 Do contrário Luci somente responderá o chat se tiver sido devidamente *marcada* pelo usuário (**@Luci**), que deverá processar o texto buscando extrair a intenção da mensagem e retornando a resposta mais adequada.
 
@@ -81,7 +81,7 @@ Uma vez recebida uma mensagem de um usuário através da API Luci irá processar
 
 
 
-![user interaction](https://cdn.discordapp.com/attachments/730553974591062018/731230548491501618/User_interaction_Usecase.png)
+![user interaction](https://i.ibb.co/bXfddHb/User-interaction-Usecase.png)
 
 
 ## Arquitetura de intenções
