@@ -5,7 +5,7 @@ Você pode contribuir no desenvolvimento da Luci de algumas formas:
 
 - **Arquitetura de projeto**:
     + Você pode contribuir dando sugestões de *features*, modelos, arquiteturas, algoritmos e qualquer outra forma de ideia para de prototipagem na Luci;
-    + Para contribuir com ideias de projeto entre em contato com o desenvolvedor e os demais contribuidores no servidor de testes da Luci no Discord: https://discord.gg/d7RNt8
+    + Para contribuir com ideias de projeto entre em contato com o desenvolvedor e os demais contribuidores no servidor de testes da Luci no Discord: https://discord.gg/kmSxzWG
 
 - **Código-fonte**:
     + Você pode contribuir com melhorias, otimização, refatoração e implementação do código fonte da Luci;
