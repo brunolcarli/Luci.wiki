@@ -141,12 +141,13 @@ Ao analisar o algoritmo podemos modularizá-lo em camadas de processamento, send
 - **Camada de saída**:
     + Devolve para o módulo solicitante como saída o retorno obtido da camada de seleção da resposta.
 
-Este mecanismo é um primeiro passo para uma possível otimização, cuja envolve algumas camadas a mais, sendo elas:
+## Fluxo do processamento de mensagens
 
-- Camada de análise léxica:
-    + Deve analisar o texto buscando extrair mais informações que possam refinar ainda mais a seleção da resposta. Tais elementos podem ser hora e local, sujeito, objeto, pronomes, verbo, dentre entre outros elementos textuais de magnitude sintática que sejam relevantes.
-- Camada de tomada de decisão:
-    + Propõe se não, o maior desafio cujo é projetar um mecanismo tomador de decisão, cujo identifique qual melhor saída a ser retornada baseada em diferentes fatores, como intenções, humor do bot ou mesmo outras possibilidades ainda não pensadas.
+O fluxo do processamento de mensagens consistem primeiramente na execução dos comandos da da Luci. Por serem implícitos estes exercem maior prioridade de execução, logo, se uma mensagem enviada no chat for um comando interno, Luci logo deverá devolver o processamento do comando. DO contrário haverá a tentativa da alteração do humor baseado nas polaridades e ofensividade do texto.
+
+A resposta ao chat somente se dará se Luci tiver sido mencionada ou se a o texto tiver cunho ofensivo e, neste caso, Luci decidirá sorteando um valor booleano (`True` ou `False`) ou seja 50% de chance, de responder a mensagem ofensiva, isto é, no caso do valor sorteado ser **verdadeiro**. O fluxo pode ser ilustrado através do diagrama de atividades abaixo:
+
+![fluxo de processamento](https://i.ibb.co/3fTvRjV/response-mech.png)
 
 Esta é uma proposta de otimização futura que ainda carece de melhor definição:
 
