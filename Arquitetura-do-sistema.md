@@ -2,7 +2,6 @@ Esta página pretende descrever e ilustrar o comportamento e interação do sist
 
 - [Visão global](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#vis%C3%A3o-global)
 - [Comunicação com usuário](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema#comunica%C3%A7%C3%A3o-com-usu%C3%A1rio)
-- Comunicação com APIs
 - [Arquitetura de intenções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-de-inten%C3%A7%C3%B5es)
 - [Arquitetura emocional](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#arquitetura-emocional)
     + [Ampulheta das emoções](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema/#ampulheta-das-emo%C3%A7%C3%B5es)
@@ -149,9 +148,6 @@ A resposta ao chat somente se dará se Luci tiver sido mencionada ou se a o text
 
 ![fluxo de processamento](https://i.ibb.co/3fTvRjV/response-mech.png)
 
-Esta é uma proposta de otimização futura que ainda carece de melhor definição:
-
-![future optimization](https://cdn.discordapp.com/attachments/730553974591062018/730919804957098106/Complex_intention_response_archicture.png)
 
 ## Arquitetura emocional
 
