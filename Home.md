@@ -25,7 +25,7 @@
     + [Arquitetura do sistema](https://github.com/brunolcarli/Luci/wiki/Arquitetura-do-sistema)
     + Modelos de dados
     + [Mapa de intenções](https://github.com/brunolcarli/Luci/wiki/Mapa-de-inten%C3%A7%C3%B5es)
-    + Tecnologias
+    + [Tecnologias](https://github.com/brunolcarli/Luci/network/dependencies)
     + Arquitetura de comandos
 - **Tutoriais**:
     + Conversando com o bot
