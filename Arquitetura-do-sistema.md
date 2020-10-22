@@ -43,7 +43,7 @@ Exemplo:
 
 #### Mensagem de cunho ofensivo
 
-Mensagens que contém teor ofensivo, como palavrões e más intenções podem retornam uma resposta da Luci no canal onde a mensagem foi enviada, independente de possuir ou não uma menção à Luci.
+Mensagens que contém teor ofensivo, como palavrões e más intenções podem retornar uma resposta da Luci no canal onde a mensagem foi enviada, independente de possuir ou não uma menção à Luci.
 
 - Estas mensagens dependem de comunicação com API externa.
 
