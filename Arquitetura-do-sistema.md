@@ -26,7 +26,7 @@ A partir de uma visão global do sistema, pode-se dizer que a Luci depende em pa
 
 #### Mensagens endereçadas ao canal
 
-São mensagens **que não marcam a Luci no chat**. Entendendo-se aqui por "marcar", mencionar ou mesmo adicionar a tag discord que aponte para a Luci em uma mensagem de texto nos chats dos canais dos servidores em que a Luci esteja presente. Estas mensagens são atualmente ignoradas pela Luci, não resultando no retorno de uma mensagem de resposta para a interface do Discord.
+São mensagens **que não marcam a Luci no chat**. Entendendo-se aqui por "marcar", mencionar ou mesmo adicionar a tag discord que aponte para a Luci em uma mensagem de texto nos chats dos canais dos servidores em que a Luci esteja presente. Estas mensagens são atualmente ignoradas pela Luci, não resultando no retorno de uma mensagem de resposta para a interface do Discord, porém podem impactar diretamente na modificação de atributos emocionais e comportamentais da Luci.
 
 #### Mensagens endereçadas a Luci em um canal
 
