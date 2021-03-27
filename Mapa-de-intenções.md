@@ -50,8 +50,7 @@ As intenções são mapeadas através de rótulos numéricos. As tabelas abaixo 
 | 2      | MUSIC              |
 | 3      | SPORTS_AND_PLAYING |
 | 4      | TRAVELING          |
-| 5      | RESPONSIBLE        |
-| 6      | BAD_INTENTION      |
+
 
 ## Good Intentions
 
