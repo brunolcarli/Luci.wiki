@@ -28,6 +28,7 @@
     + [Tecnologias](https://github.com/brunolcarli/Luci/network/dependencies)
     + Arquitetura de comandos
 - **Tutoriais**:
+    + [Instalação e execução do ambiente de desenvolvimento](https://github.com/brunolcarli/Luci/wiki/Instala%C3%A7%C3%A3o-e-execu%C3%A7%C3%A3o)
     + Conversando com o bot
     + Comandos do bot
     + Humor da Luci
