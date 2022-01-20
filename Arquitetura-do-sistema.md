@@ -140,6 +140,13 @@ Ao analisar o algoritmo podemos modularizá-lo em camadas de processamento, send
 - **Camada de saída**:
     + Devolve para o módulo solicitante como saída o retorno obtido da camada de seleção da resposta.
 
+#### Saída por LSTM
+
+No contexto atual do sistema, a resposta do algoritmo acima não é mais sorteada, mas sim mapeada para uma rede geradora de previsão a nível de caracteres, cuja gera o output do texto baseado na intenção específica identificada pelo algoritmo acima. O fluxo inteiro pode ser ilustrado pelo diagrama abaixo:
+
+![LSTMOut](https://media.discordapp.net/attachments/730553974591062018/829185289071099914/luci_response_network.png?width=875&height=402)
+
+
 ## Fluxo do processamento de mensagens
 
 O fluxo do processamento de mensagens consistem primeiramente na execução dos comandos da da Luci. Por serem implícitos estes exercem maior prioridade de execução, logo, se uma mensagem enviada no chat for um comando interno, Luci logo deverá devolver o processamento do comando. DO contrário haverá a tentativa da alteração do humor baseado nas polaridades e ofensividade do texto.
