@@ -142,7 +142,7 @@ Clone o Jion do seu repositório em um novo diretório, crie um novo ambiente vi
 $ cd workspace
 $ git clone https://github.com/<SEU_USERNAME>/jion.git
 $ cd jion
-$ mkvirtualenv jion -p python 3
+$ mkvirtualenv jion -p python3
 $ (jion) make install
 ```
 
@@ -189,7 +189,7 @@ Você deve ter dois servidores em execução agora:
 
 # 3 Luci
 
-A luci é o componente final || até o momento || e sua instalação não é muito diferente. Faça um **fork** deste repositório, assim como nos outros serviços. Clone o repositório em um novo diretório e instancie um novo ambiente virtual python. Quando tudo estiver configurado, Luci deve estar se comunicando com os dois serviços que acabamos de executar (LISA e Jion).
+A Luci é o componente final || até o momento || e sua instalação não é muito diferente. Faça um **fork** deste repositório, assim como nos outros serviços. Clone o repositório em um novo diretório e instancie um novo ambiente virtual python. Quando tudo estiver configurado, Luci deve estar se comunicando com os dois serviços que acabamos de executar (LISA e Jion).
 
 
 
@@ -197,7 +197,7 @@ A luci é o componente final || até o momento || e sua instalação não é mui
 $ cd workspace
 $ git clone https://github.com/<SEU_USERNAME>/luci.git
 $ cd luci
-$ mkvirtualenv jion -p python 3
+$ mkvirtualenv luci -p python3
 $ (luci) make install
 ```
 
@@ -205,7 +205,7 @@ A luci não precisa de migrações, mas vamos escrever um novo arquivo que conte
 
 ```
 TOKEN=seu_token
-LISA_URL=https:localhost:2156/graphql/
+LISA_URL=http://localhost:2154/graphql/
 BACKEND_URL=http://localhost:6500/graphql/
 SETTINGS_MODULE=development
 REDIS_HOST=localhost
