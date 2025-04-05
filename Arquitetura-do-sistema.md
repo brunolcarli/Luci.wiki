@@ -91,12 +91,12 @@ Em uma escala mais abrangente temos as intenções globais (**global intentions*
 
 Supondo que o diagrama ilustrativo de atividades abaixo proponha que o sistema possui três intenções globais, `A`, `B` e `C`, podendo cada uma delas ter suas sub-intenções específicas. No caso da intenção geral `A`, ela subdivide-se nas intenções específicas `X`, `Y` e `Z`, enquanto a intenção geral `B` subdivide-se em `I`, `J` e `K`:
 
-![abstract intention tree](https://cdn.discordapp.com/attachments/730553974591062018/730802246203342978/Abstract_Intention_Tree_example.png)
 
+![](https://media.discordapp.net/attachments/730553974591062018/730802246203342978/Abstract_Intention_Tree_example.png?ex=67f298a1&is=67f14721&hm=e70f471c616d5d80098e3701f5de2bc9e7804da7077070ffbf85c89674cb7c8b&=&format=webp&quality=lossless&width=845&height=618)
 
 Para uma primeira intenção de release (`v1`) definiu-se as seguintes intenções que Luci poderá identificar, estas estão ilustradas no seguinte mapa mental:
 
-![global intentions mindmap](https://cdn.discordapp.com/attachments/730553974591062018/730806690789720114/Luci_Intentions_mindmap.png)
+![](https://media.discordapp.net/attachments/730553974591062018/730806690789720114/Luci_Intentions_mindmap.png?ex=67f29cc4&is=67f14b44&hm=aeaed123f1be191b001d1ed60767fb9ceef5083f851bb330ba0d136668a12dc1&=&format=webp&quality=lossless&width=986&height=618)
 
 Uma das possibilidades de resposta de uma mensagem de texto proposta é que Luci identifica a intenção específica e retorne uma resposta coerente à esta intenção.
 
@@ -115,7 +115,7 @@ Luci deve entender que esta é uma **boa intenção** (Good intention) e diz res
 
 A forma mais básica de seleção de resposta para a arquitetura de intenções é definida pela escolha aleatória de uma dentre **N** possibilidades de exemplos ja pré-definidos de respostas para uma determinada intenção. O exemplo ilustrado no diagrama de atividades a seguir propõe o mecanismo de escolha "inocente", pois escolhe inocentemente uma resposta conhecida para uma intenção identificada:
 
-![random naive intention response](https://cdn.discordapp.com/attachments/730553974591062018/730864229275664518/Random_predefined_intention_response_abstract_example.png)
+![](https://media.discordapp.net/attachments/730553974591062018/730864229275664518/Random_predefined_intention_response_abstract_example.png?ex=67f2299b&is=67f0d81b&hm=31f38cbdc61c7e6becfb7ad410acc9c907f2af6045fb479ae51bd8d74bb2874a&=&format=webp&quality=lossless&width=732&height=608)
 
 Desta forma, uma intenção `A` somente retornaria as respostas `this is cool`, `allright then` ou `sure i like`. Os vetores de saida devem ser mapeados no módulo `output_vectors.py`
 
@@ -123,11 +123,15 @@ Desta forma, uma intenção `A` somente retornaria as respostas `this is cool`, 
 
 Se unirmos as peças construiremos o algoritmo de seleção de respostas de intenções simples, inocente, porém funcional até certo ponto.
 
-![simple intention response mechanism](https://cdn.discordapp.com/attachments/730553974591062018/730875290397442113/Basic_naive_abstract_response_mechanism.png)
+![](https://cdn.discordapp.com/attachments/730553974591062018/730875290397442113/Basic_naive_abstract_response_mechanism.png?ex=67f233e8&is=67f0e268&hm=471cafe67d9d9679478c93451c38dbecad690c1d74482313a442a8a2f7901035&format=webp&quality=lossless&width=382&height=712)
+
 
 A ideia trata, em um âmbito geral, de receber uma mensagem de texto, classificar sua intenção, retornar uma resposta adequada para a intenção classificada. No diagrama abaixo, as linhas vermelhas indicam o caminho que a mensagem de exemplo faria pelo algoritmo:
 
-![Example 1](https://cdn.discordapp.com/attachments/730553974591062018/730880188073639946/Example_simple_mechanism.png)
+
+
+
+![](https://media.discordapp.net/attachments/730553974591062018/730880188073639946/Example_simple_mechanism.png?ex=67f23877&is=67f0e6f7&hm=395a8b946372d59ba86d3cc6b4965fbc1f846984470679c0c6eb0912522a3f99&=&format=webp&quality=lossless&width=375&height=712)
 
 Ao analisar o algoritmo podemos modularizá-lo em camadas de processamento, sendo elas:
 
@@ -140,12 +144,15 @@ Ao analisar o algoritmo podemos modularizá-lo em camadas de processamento, send
 - **Camada de saída**:
     + Devolve para o módulo solicitante como saída o retorno obtido da camada de seleção da resposta.
 
+![](https://media.discordapp.net/attachments/730553974591062018/730919804957098106/Complex_intention_response_archicture.png?ex=67f25d5d&is=67f10bdd&hm=55ecb8f20846ea9d220a66ae81418a4ed43b903caec314daca505d89a207d7be&=&format=webp&quality=lossless&width=589&height=712)
+
+
 #### Saída por LSTM
 
 No contexto atual do sistema, a resposta do algoritmo acima não é mais sorteada, mas sim mapeada para uma rede geradora de previsão a nível de caracteres, cuja gera o output do texto baseado na intenção específica identificada pelo algoritmo acima. O fluxo inteiro pode ser ilustrado pelo diagrama abaixo:
 
-![LSTMOut](https://media.discordapp.net/attachments/730553974591062018/829185289071099914/luci_response_network.png?width=875&height=402)
 
+![](https://media.discordapp.net/attachments/730553974591062018/829185289071099914/luci_response_network.png?ex=67f293ba&is=67f1423a&hm=8683fd4e99d199d0833ea302e7321c2c5a890fb6bc77c1b3a1ed503e94447a9b&=&format=webp&quality=lossless&width=1237&height=569)
 
 ## Fluxo do processamento de mensagens
 
@@ -153,8 +160,7 @@ O fluxo do processamento de mensagens consistem primeiramente na execução dos 
 
 A resposta ao chat somente se dará se Luci tiver sido mencionada ou se a o texto tiver cunho ofensivo e, neste caso, Luci decidirá sorteando um valor booleano (`True` ou `False`) ou seja 50% de chance, de responder a mensagem ofensiva, isto é, no caso do valor sorteado ser **verdadeiro**. O fluxo pode ser ilustrado através do diagrama de atividades abaixo:
 
-![fluxo de processamento](https://i.ibb.co/3fTvRjV/response-mech.png)
-
+![](https://media.discordapp.net/attachments/730553974591062018/742168400641654844/response_mech.png?ex=67f26aef&is=67f1196f&hm=c6ee6e97f793791ced5f0c348c0cacd8acb5053e1e2046abaa68123eacfe6569&=&format=webp&quality=lossless&width=312&height=711)
 
 ## Arquitetura emocional
 
@@ -164,7 +170,7 @@ Uma das features propostas para este projeto é que Luci possa ter suas própria
 
 Para medir e definir o humor de Luci foi-se inspirado na teoria da Ampulheta de emoções ([*The hourglass of emotions*](https://sentic.net/hourglass-of-emotions.pdf)) de E. Cambria, A. Livingstone, e A. Hussain (2012) apresentando o seguinte esquema:
 
-![hourglass](https://cdn.discordapp.com/attachments/730553974591062018/730932636893315072/The-Hourglass-of-Emotions.png)
+![](https://media.discordapp.net/attachments/730553974591062018/730932636893315072/The-Hourglass-of-Emotions.png?ex=67f26950&is=67f117d0&hm=667e4e33d1cdf10b93c5b0ac80b35e0165f8af711b47a0cfa78288cf7698ff55&=&format=webp&quality=lossless&width=765&height=622)
 
 As emoções apresentadas nas faixas máximas (+3, -3) não serão consideradas para este projeto, representado demasiada complexidade e eticamente respeitando as proposições das leis da robótica. Portanto será utilizado como mapa de emoções os dados apresentados na tabela adaptada abaixo:
 
